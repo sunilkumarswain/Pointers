@@ -1,0 +1,23 @@
+extern int *val; //val is an uninitialized variable hence stored in bss segment
+void storeVal(int );
+void runPtrs();
+void runPtrExer1();
+void runPtrExer2();
+void runPtrExer3();
+void runPtrExer4();
+void runPtrExer5();
+void runPtrExer6();
+void runPtrExer7();
+void runPtrExer8();
+void runPtrExer9();
+void runPtrExer10();
+void runPtrExer11();
+void runPtrExer12();
+void runPtrExer13();
+void runPtrExer14();
+void runPtrExer15();
+void runPtrExer16();
+void runPtrExer17();
+void usingFptr();
+void passFptr();
+void arrOfFptrs();
